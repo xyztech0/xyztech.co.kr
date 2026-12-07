@@ -57,8 +57,9 @@ if (footer) {
       </div>
       <div class="container footer-meta">
         <p>상호 엑스와이지(xyz)테크 · 대표 박재훈 · 사업자등록번호 498-52-00813</p>
-        <p>설계사무소 · 경기도 안산시 단원구 신길동 1229번지 리드스마트스퀘어지식산업센터 제8층 F동 864호</p>
-        <p>샌드블라스팅 작업장 · 경기도 안산시 단원구 산단로 326, 20동 117호 · E-mail ceo@xyztech.co.kr</p>
+        <p>본사 및 공장 · 경기도 안산시 단원구 신길동 1229번지 리드스마트스퀘어지식산업센터 제8층 F동 864호</p>
+        <p>샌드블라스팅 작업장 · 경기도 안산시 단원구 산단로 326, 20동 117호</p>
+        <p>Tel. 031-495-6002 · Fax. 031-495-7002 · E-mail ceo@xyztech.co.kr</p>
         <p>© <span data-year></span> XYZ TECH. All rights reserved.</p>
       </div>
     </footer>`;
