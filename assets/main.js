@@ -7,10 +7,10 @@ if (["company.html", "services.html"].includes(legacyFile)) {
 }
 const page = document.body.dataset.page || "home";
 
-const siteVersion = "20260915-43";
+const siteVersion = "20260907-39";
 const navItems = [
   { key: "company", en: "COMPANY", ko: "회사소개", href: `company.html?v=${siteVersion}`, children: [["인사말", `company.html?v=${siteVersion}`], ["인증서", `certifications.html?v=${siteVersion}`], ["조직도", `organization.html?v=${siteVersion}`], ["오시는 길", `location.html?v=${siteVersion}`]] },
-  { key: "services", en: "BUSINESS", ko: "사업분야", href: `services.html?v=${siteVersion}`, children: [["지그", `services.html?v=${siteVersion}`], ["단독설비", `automation.html?v=${siteVersion}`]] },
+  { key: "services", en: "BUSINESS", ko: "사업분야", href: `services.html?v=${siteVersion}`, children: [["지그", `services.html?v=${siteVersion}`], ["자동화설비", `automation.html?v=${siteVersion}`]] },
   { key: "contact", en: "CONTACT", ko: "문의", href: `contact.html?v=${siteVersion}`, children: [["문의", `contact.html?v=${siteVersion}`], ["공지사항", `notices.html?v=${siteVersion}`]] }
 ];
 
@@ -46,7 +46,7 @@ if (footer) {
       <div class="container footer-main">
         <div class="footer-brand">
           ${brand}
-          <p>생산공정과 작업환경을 이해하고, 산업 단독설비와 용접지그를 설계부터 제작까지 수행합니다.</p>
+          <p>생산공정과 작업환경을 이해하고, 산업 자동화설비와 용접지그를 설계부터 제작까지 수행합니다.</p>
         </div>
         <nav class="footer-nav" aria-label="하단 메뉴">
           ${navItems.map(item => `<a href="${item.href}">${item.en} · ${item.ko}</a>`).join("")}
@@ -57,7 +57,7 @@ if (footer) {
       </div>
       <div class="container footer-meta">
         <p>상호 엑스와이지(xyz)테크 · 대표 박재훈 · 사업자등록번호 498-52-00813</p>
-        <p>설계사무소 · 경기도 안산시 단원구 풍전로 37-9, 301동 235호</p>
+        <p>설계사무소 · 경기도 안산시 단원구 신길동 1229번지 리드스마트스퀘어지식산업센터 제8층 F동 864호</p>
         <p>샌드블라스팅 작업장 · 경기도 안산시 단원구 산단로 326, 20동 117호 · E-mail ceo@xyztech.co.kr</p>
         <p>© <span data-year></span> XYZ TECH. All rights reserved.</p>
       </div>
